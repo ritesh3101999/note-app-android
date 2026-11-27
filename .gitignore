@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+.antigravitycli/
+local.properties
+*.iml
+app/build/
+build/
+captures/
+.cxx/
+*.apk
+*.aab
